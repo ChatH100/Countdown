@@ -1,0 +1,29 @@
+<ci:ComponentBase
+    x:Class="Countdown.CountdownControl"
+    x:TypeArguments="models:CountdownSettings"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ci="http://classisland.tech/schemas/xaml/core"
+    xmlns:models="clr-namespace:Countdown.Models">
+
+    <TransitioningContentControl x:Name="Carousel"
+                                 Height="34"
+                                 MinWidth="240"
+                                 Margin="8,2"
+                                 HorizontalAlignment="Left"
+                                 VerticalAlignment="Center"
+                                 HorizontalContentAlignment="Center"
+                                 VerticalContentAlignment="Center"
+                                 FontSize="16"
+                                 FontWeight="SemiBold">
+        <TransitioningContentControl.Styles>
+            <Style Selector="TextBlock">
+                <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+            </Style>
+        </TransitioningContentControl.Styles>
+        <TransitioningContentControl.PageTransition>
+            <CrossFade Duration="0:0:0.35" />
+        </TransitioningContentControl.PageTransition>
+    </TransitioningContentControl>
+
+</ci:ComponentBase>

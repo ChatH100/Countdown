@@ -1,0 +1,8 @@
+id: classisland.countdown
+name: 考试倒计时
+description: 单行轮播显示考试倒计时；考试结束后自动隐藏，可设置下一场考试。
+entranceAssembly: "Countdown.dll"
+url: https://github.com/ClassIsland/ExamplePlugins
+apiVersion: 2.0.0.0
+version: 1.2.0.0
+author: ChatH100

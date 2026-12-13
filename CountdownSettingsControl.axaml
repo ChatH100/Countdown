@@ -1,0 +1,34 @@
+<ci:ComponentBase
+    x:Class="Countdown.CountdownSettingsControl"
+    x:TypeArguments="models:CountdownSettings"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ci="http://classisland.tech/schemas/xaml/core"
+    xmlns:models="clr-namespace:Countdown.Models">
+
+    <StackPanel Spacing="8" Margin="8">
+        <TextBlock Text="当前考试名称" FontWeight="SemiBold" />
+        <TextBox x:Name="ExamNameBox"
+                 Watermark="例如：期末考试" />
+
+        <TextBlock Text="当前考试日期" FontWeight="SemiBold" />
+        <DatePicker x:Name="ExamDatePicker" />
+
+        <TextBlock Text="下一场考试名称（可选）" FontWeight="SemiBold" />
+        <TextBox x:Name="NextExamNameBox"
+                 Watermark="留空时只显示倒计时" />
+
+        <TextBlock Text="下一场考试日期（可选）" FontWeight="SemiBold" />
+        <DatePicker x:Name="NextExamDatePicker" />
+        <TextBlock Text="当前考试结束后，若未设置下一场考试日期，组件将自动隐藏。"
+                   Opacity="0.7"
+                   TextWrapping="Wrap" />
+
+        <TextBlock Text="轮播切换间隔（秒）" FontWeight="SemiBold" />
+        <NumericUpDown x:Name="CarouselIntervalBox"
+                       Minimum="1"
+                       Maximum="300"
+                       Increment="1" />
+    </StackPanel>
+
+</ci:ComponentBase>

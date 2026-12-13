@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ClassIsland 插件": {
+      "commandName": "Executable",
+      "executablePath": "F:\\ClassIsland_app_windows_x64_full_folder\\app-2.1.0.1-0\\ClassIsland.Desktop.exe",
+      "commandLineArgs": "-epp \"$(TargetDir)\"",
+      "workingDirectory": "F:\\ClassIsland_app_windows_x64_full_folder\\app-2.1.0.1-0"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Countdown</AssemblyName>
+    <RootNamespace>Countdown</RootNamespace>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <CreateCipx>false</CreateCipx>
+  </PropertyGroup>
+
+  <Target Name="PackCipx" AfterTargets="Build">
+    <MakeDir Directories="$(MSBuildProjectDirectory)\cipx" />
+    <ZipDirectory SourceDirectory="$(OutputPath)"
+                  DestinationFile="$(MSBuildProjectDirectory)\cipx\$(AssemblyName).cipx"
+                  Overwrite="true" />
+  </Target>
+
+  <ItemGroup>
+    <PackageReference Include="ClassIsland.PluginSdk" Version="2.1.0.1">
+      <ExcludeAssets>runtime; native</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.yml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
+
+
